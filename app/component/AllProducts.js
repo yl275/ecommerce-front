@@ -4,10 +4,10 @@ import ProductBox from "./ProductBox";
 import ProductsGrid from "./ProductGrid";
 import Title from "./Title";
 
-export default function AllProducts({ products }) {
+export default function AllProducts({ products, title = "All Products" }) {
   return (
     <Center>
-      <Title>All Products</Title>
+      <Title>{title}</Title>
 
       <ProductsGrid>
         {products &&
